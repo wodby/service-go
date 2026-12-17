@@ -10,15 +10,15 @@ labels:
 options:
 - version: '1.27'
   default: true
-  tag: 1.27-r10
-  digest: sha256:7eb3703049f9a2f9f0c351541d7da39a35e93308a53ca4e212e4078dc047c5ff
-  devTag: 1.27-dev-r10
-  devDigest: sha256:f08becf68e61b9a3de3cc11508fd243986a4249ea7fe0239a46f8dd56ef0a2a1
+  tag: 1.27-r11
+  digest: sha256:e67605351caec31269502edf81f70a5af085ce04d91aa3e020eb8025fdcbd9c4
+  devTag: 1.27-dev-r11
+  devDigest: sha256:32f4d6470a1c070e776c96720903d11b4903fce93332051b582929c21d5eec25
 - version: '1.26'
-  tag: 1.26-r10
-  digest: sha256:50ec71115ccec8d0beede350885c3afb6d2dfb2ec31cbd95d7c2118ff329c702
-  devTag: 1.26-dev-r10
-  devDigest: sha256:8d9de05cd24bfdfb772d06191976dfe84dc7c93e0479b60c177fa8674ffdcb43
+  tag: 1.26-r11
+  digest: sha256:be30663f701d950a504339b1aa05cbd230df8fc960fbd8b60c14c5799c39d559
+  devTag: 1.26-dev-r11
+  devDigest: sha256:3ccac0da7e6cc1eb013128dcb9bebb9ec832a117acd012dfdd0824a03dc44f05
 endpoints:
 - name: go
   ports:
